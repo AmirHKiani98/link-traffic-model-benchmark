@@ -1,0 +1,73 @@
+link_id,wave,speed_km_h,travel_time_s,at_least_step,selected
+1,"free-flow (PQ, SQ, LTM sending)",10.0,33.811453123717826,True,False
+1,"free-flow (PQ, SQ, LTM sending)",15.0,22.54096874914521,True,False
+1,"free-flow (PQ, SQ, LTM sending)",20.0,16.905726561858913,True,False
+1,"free-flow (PQ, SQ, LTM sending)",25.0,13.524581249487127,True,False
+1,"free-flow (PQ, SQ, LTM sending)",30.0,11.270484374572606,True,False
+1,"free-flow (PQ, SQ, LTM sending)",35.0,9.66041517820509,True,True
+1,"free-flow (PQ, SQ, LTM sending)",40.0,8.452863280929456,True,False
+1,"free-flow (PQ, SQ, LTM sending)",50.0,6.762290624743564,True,False
+1,"free-flow (PQ, SQ, LTM sending)",60.0,5.635242187286303,True,False
+1,"free-flow (PQ, SQ, LTM sending)",70.0,4.830207589102545,False,False
+1,"free-flow (PQ, SQ, LTM sending)",80.0,4.226431640464728,False,False
+1,backward wave (LTM receiving),5.0,67.62290624743565,True,False
+1,backward wave (LTM receiving),10.0,33.811453123717826,True,False
+1,backward wave (LTM receiving),15.0,22.54096874914521,True,False
+1,backward wave (LTM receiving),20.0,16.905726561858913,True,False
+1,backward wave (LTM receiving),25.0,13.524581249487127,True,False
+1,backward wave (LTM receiving),30.0,11.270484374572606,True,True
+1,backward wave (LTM receiving),40.0,8.452863280929456,True,True
+2,"free-flow (PQ, SQ, LTM sending)",10.0,28.0530832571574,True,False
+2,"free-flow (PQ, SQ, LTM sending)",15.0,18.702055504771597,True,False
+2,"free-flow (PQ, SQ, LTM sending)",20.0,14.0265416285787,True,False
+2,"free-flow (PQ, SQ, LTM sending)",25.0,11.22123330286296,True,False
+2,"free-flow (PQ, SQ, LTM sending)",30.0,9.351027752385798,True,False
+2,"free-flow (PQ, SQ, LTM sending)",35.0,8.015166644902113,True,True
+2,"free-flow (PQ, SQ, LTM sending)",40.0,7.01327081428935,True,False
+2,"free-flow (PQ, SQ, LTM sending)",50.0,5.61061665143148,True,False
+2,"free-flow (PQ, SQ, LTM sending)",60.0,4.675513876192899,False,False
+2,"free-flow (PQ, SQ, LTM sending)",70.0,4.007583322451056,False,False
+2,"free-flow (PQ, SQ, LTM sending)",80.0,3.506635407144675,False,False
+2,backward wave (LTM receiving),5.0,56.1061665143148,True,False
+2,backward wave (LTM receiving),10.0,28.0530832571574,True,False
+2,backward wave (LTM receiving),15.0,18.702055504771597,True,False
+2,backward wave (LTM receiving),20.0,14.0265416285787,True,False
+2,backward wave (LTM receiving),25.0,11.22123330286296,True,False
+2,backward wave (LTM receiving),30.0,9.351027752385798,True,True
+2,backward wave (LTM receiving),40.0,7.01327081428935,True,True
+3,"free-flow (PQ, SQ, LTM sending)",10.0,41.28120705686521,True,False
+3,"free-flow (PQ, SQ, LTM sending)",15.0,27.520804704576808,True,False
+3,"free-flow (PQ, SQ, LTM sending)",20.0,20.640603528432607,True,False
+3,"free-flow (PQ, SQ, LTM sending)",25.0,16.512482822746087,True,False
+3,"free-flow (PQ, SQ, LTM sending)",30.0,13.760402352288404,True,False
+3,"free-flow (PQ, SQ, LTM sending)",35.0,11.794630587675774,True,True
+3,"free-flow (PQ, SQ, LTM sending)",40.0,10.320301764216303,True,False
+3,"free-flow (PQ, SQ, LTM sending)",50.0,8.256241411373043,True,False
+3,"free-flow (PQ, SQ, LTM sending)",60.0,6.880201176144202,True,False
+3,"free-flow (PQ, SQ, LTM sending)",70.0,5.897315293837887,True,False
+3,"free-flow (PQ, SQ, LTM sending)",80.0,5.160150882108152,True,False
+3,backward wave (LTM receiving),5.0,82.56241411373043,True,False
+3,backward wave (LTM receiving),10.0,41.28120705686521,True,False
+3,backward wave (LTM receiving),15.0,27.520804704576808,True,False
+3,backward wave (LTM receiving),20.0,20.640603528432607,True,False
+3,backward wave (LTM receiving),25.0,16.512482822746087,True,False
+3,backward wave (LTM receiving),30.0,13.760402352288404,True,True
+3,backward wave (LTM receiving),40.0,10.320301764216303,True,True
+4,"free-flow (PQ, SQ, LTM sending)",10.0,30.586564297017173,True,False
+4,"free-flow (PQ, SQ, LTM sending)",15.0,20.391042864678113,True,False
+4,"free-flow (PQ, SQ, LTM sending)",20.0,15.293282148508586,True,False
+4,"free-flow (PQ, SQ, LTM sending)",25.0,12.234625718806868,True,False
+4,"free-flow (PQ, SQ, LTM sending)",30.0,10.195521432339056,True,False
+4,"free-flow (PQ, SQ, LTM sending)",35.0,8.739018370576334,True,True
+4,"free-flow (PQ, SQ, LTM sending)",40.0,7.646641074254293,True,False
+4,"free-flow (PQ, SQ, LTM sending)",50.0,6.117312859403434,True,False
+4,"free-flow (PQ, SQ, LTM sending)",60.0,5.097760716169528,True,False
+4,"free-flow (PQ, SQ, LTM sending)",70.0,4.369509185288167,False,False
+4,"free-flow (PQ, SQ, LTM sending)",80.0,3.8233205371271466,False,False
+4,backward wave (LTM receiving),5.0,61.173128594034345,True,False
+4,backward wave (LTM receiving),10.0,30.586564297017173,True,False
+4,backward wave (LTM receiving),15.0,20.391042864678113,True,False
+4,backward wave (LTM receiving),20.0,15.293282148508586,True,False
+4,backward wave (LTM receiving),25.0,12.234625718806868,True,False
+4,backward wave (LTM receiving),30.0,10.195521432339056,True,True
+4,backward wave (LTM receiving),40.0,7.646641074254293,True,True

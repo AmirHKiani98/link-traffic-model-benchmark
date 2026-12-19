@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Common observation and evaluation settings. Parameter values selected separately for each model and calibration recording are in Table~\ref{tab:calibrated_parameters}.}
+\label{tab:conf_parameters}
+\begin{tabular}{lp{0.65\linewidth}}
+\toprule
+Setting & Value \\
+\midrule
+Trajectory sampling & 0.04~s \\
+Prediction horizon & 5~s, reinitialized from observations at every interval \\
+Evaluation interval & 5~s, non-overlapping, on links 1--4 \\
+Spatial target & Link density and crossings at the downstream boundary \\
+Cell lengths & 21.2--26.0~m, equal within each link \\
+CTM substeps & $m=\lceil\Delta t\max(u_f,w)/\ell_{\min}\rceil$, with $\delta t=\Delta t/m$ \\
+PW substeps & $m=\max(1,\lceil\max_i v_i(t)\Delta t/\ell_i\rceil)$, with speeds held at $t$ \\
+PQ, SQ, LTM updates & One cumulative-count update per 5-s interval; no internal cells \\
+\bottomrule
+\end{tabular}
+\end{table}

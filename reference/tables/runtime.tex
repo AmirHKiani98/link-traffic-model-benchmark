@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Wall-clock seconds on 30 October (917.8~s). Evaluation runs comprise 724 scored predictions (median of seven); full runs comprise 113,150 independent one-step predictions from all trajectory frames on five links (median of three). Full runs use one or 28 processes. Single-process sweep totals are estimates from 40 sampled grid points; 28-process sweep times are single measurements. PW is not calibrated.}
+\label{tab:runtime}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \makecell{Evaluation\\1 process} & \makecell{Full\\1 process} & \makecell{Full\\28 processes} & \makecell{Grid\\points} & \makecell{Sweep\\1 process (est.)} & \makecell{Sweep\\28 processes} \\
+\midrule
+CTM & 0.089 & 8.9 & 4.7 & 5544 & 500.9 & 50.3 \\
+PQ & 0.089 & 13.9 & 5.0 & 88 & 8.8 & 0.7 \\
+SQ & 0.107 & 16.5 & 5.5 & 792 & 96.6 & 7.5 \\
+LTM & 0.074 & 10.9 & 5.0 & 5544 & 413.3 & 36.7 \\
+PW & 0.838 & 152.5 & 16.6 & --- & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,4 @@
+recording,recording_length_s,vehicles_in_recording,through_vehicles,scored_from_s,scored_to_s,intervals_per_link,link_intervals,mean_flow_veh_h,mean_density_veh_km,role
+d1_20181024_0830_0900,818.8,922,279,5.0,815.0,162,648,1240.0,40.28377773820904,"External test: scored with parameters selected on d1_20181029_0800_0830 and, separately, on d1_20181030_0830_0900; never used for selection"
+d1_20181029_0800_0830,765.0,761,246,30.0,755.0,145,580,1221.5172413793102,38.69677041737521,Selects parameters for scoring d1_20181030_0830_0900 and d1_20181024_0830_0900; scored with parameters selected on d1_20181030_0830_0900
+d1_20181030_0830_0900,917.8,1010,347,5.0,910.0,181,724,1382.3204419889503,46.32226141349675,Selects parameters for scoring d1_20181029_0800_0830 and d1_20181024_0830_0900; scored with parameters selected on d1_20181029_0800_0830

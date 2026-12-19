@@ -1,0 +1,7 @@
+bandwidth_lags,bandwidth_s,tests,significant,conclusions_changed,all_link_conclusions_changed,standard_error_ratio_min,standard_error_ratio_max,changed
+0,0.0,60,49,2,0,0.7481381319644047,1.0994851861507482,ctm-pw density_veh_km Link 4: none (p >= 0.05) -> pw (p = 0.013); ctm-pw flow_veh_h Link 4: none (p >= 0.05) -> pw (p = 0.014)
+2,10.0,60,47,0,0,0.9536098464930408,1.0527362205505029,
+4,20.0,60,47,0,0,1.0,1.0,
+8,40.0,60,47,0,0,0.8720760895148181,1.0385809994484692,
+12,60.0,60,47,0,0,0.8308057143412086,1.121846090710829,
+24,120.0,60,47,0,0,0.6872588995414902,1.2032697020417749,

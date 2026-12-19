@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Pooled MAE on the common 1,304 link intervals, with equal recording weights. Persistence uses historical information; traffic models additionally receive observed interval inflow and PW receives observed cell speeds.}
+\label{tab:persistence}
+\begin{tabular}{lrr}
+\toprule
+Model & Density MAE ($\mathrm{veh/km}$) & Flow MAE ($\mathrm{veh/h}$) \\
+\midrule
+Persistence & 20.44 & 1006.1 \\
+CTM & 5.97 & 396.6 \\
+PQ & 8.32 & 542.1 \\
+SQ & 8.32 & 542.1 \\
+LTM & 8.48 & 542.1 \\
+PW & 4.79 & 316.2 \\
+\bottomrule
+\end{tabular}
+\end{table}

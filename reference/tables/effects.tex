@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Pooled effect sizes, CTM minus the comparator. MAE differences and their own 95\% intervals are in $\mathrm{veh/km}$ for density and $\mathrm{veh/h}$ for flow. Vehicle units are vehicles on the link for density and departures per 5-s interval for flow. The last column is the squared-error test's Holm-adjusted $p$-value over 60 distinct-pair tests, not a test of the MAE difference.}
+\label{tab:effect_sizes}
+\begin{tabular}{llllr}
+\toprule
+Target & Pair & MAE difference (95\% CI) & Vehicle difference (95\% CI) & \makecell{Adjusted\\$p$} \\
+\midrule
+Density & CTM--PQ & $-2.36\;[-2.75, -1.96]$ & $-0.217\;[-0.253, -0.181]$ & $<10^{-16}$ \\
+Density & CTM--LTM & $-2.51\;[-2.93, -2.10]$ & $-0.231\;[-0.269, -0.194]$ & $<10^{-16}$ \\
+Density & CTM--PW & $1.17\;[0.74, 1.61]$ & $0.112\;[0.072, 0.151]$ & $2.4\times10^{-3}$ \\
+Flow & CTM--PQ & $-145.5\;[-170.9, -120.0]$ & $-0.202\;[-0.237, -0.167]$ & $<10^{-16}$ \\
+Flow & CTM--LTM & $-145.5\;[-170.9, -120.0]$ & $-0.202\;[-0.237, -0.167]$ & $<10^{-16}$ \\
+Flow & CTM--PW & $80.4\;[51.9, 108.9]$ & $0.112\;[0.072, 0.151]$ & $5.8\times10^{-4}$ \\
+\bottomrule
+\end{tabular}
+\end{table}

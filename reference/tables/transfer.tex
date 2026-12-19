@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Calibration transfer: density MAE ($\mathrm{veh/km}$) and flow MAE ($\mathrm{veh/h}$). In-sample parameters are selected on the scored recording; held-out parameters on the other primary recording. External columns use parameters selected on the indicated date. Sample sizes are 580, 724, and 648 link intervals on 29, 30, and 24 October. PW is not calibrated and receives observed cell speeds.}
+\label{tab:calibration_transfer}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{29 Oct} & \multicolumn{2}{c}{30 Oct} & \multicolumn{2}{c}{24 Oct external} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Model & In-sample & Held-out & In-sample & Held-out & From 29 Oct & From 30 Oct \\
+\midrule
+\multicolumn{7}{l}{\textit{Density MAE}} \\
+CTM & 5.21 & 5.26 & 6.66 & 6.67 & 5.91 & 6.03 \\
+PQ & 7.36 & 7.36 & 9.28 & 9.28 & 8.54 & 8.54 \\
+SQ & 7.36 & 7.36 & 9.28 & 9.28 & 8.54 & 8.54 \\
+LTM & 7.30 & 7.36 & 9.28 & 9.60 & 8.59 & 8.54 \\
+PW & 4.36 & 4.36 & 5.22 & 5.22 & 4.78 & 4.78 \\
+\midrule
+\multicolumn{7}{l}{\textit{Flow MAE}} \\
+CTM & 347.6 & 350.5 & 442.2 & 442.7 & 393.9 & 400.6 \\
+PQ & 489.7 & 489.7 & 594.4 & 594.4 & 554.2 & 554.2 \\
+SQ & 489.7 & 489.7 & 594.4 & 594.4 & 554.2 & 554.2 \\
+LTM & 489.7 & 489.7 & 594.4 & 594.4 & 554.2 & 554.2 \\
+PW & 285.7 & 285.7 & 346.8 & 346.8 & 318.6 & 318.6 \\
+\bottomrule
+\end{tabular}
+\end{table}

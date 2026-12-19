@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Numerical sensitivity on the common 1,304 link intervals with cross-fitted parameters and equal recording weights. Density errors are in $\mathrm{veh/km}$; flow errors in $\mathrm{veh/h}$. The prediction horizon stays 5~s; only internal substeps change.}
+\label{tab:numerical_sensitivity}
+\begin{tabular}{llrrrr}
+\toprule
+ & & \multicolumn{2}{c}{Density} & \multicolumn{2}{c}{Flow} \\
+Model & Numerical setting & MAE & RMSE & MAE & RMSE \\
+\midrule
+CTM & CFL limit 1 (reported) & 5.97 & 10.28 & 396.6 & 684.9 \\
+CTM & CFL limit 0.5 & 6.12 & 10.05 & 406.2 & 669.4 \\
+CTM & CFL limit 0.25 & 6.24 & 10.03 & 413.8 & 666.6 \\
+CTM & Single step (no CFL) & 12.71 & 20.11 & 749.8 & 1223.2 \\
+PW & CFL limit 1 (reported) & 4.79 & 8.29 & 316.2 & 543.1 \\
+PW & CFL limit 0.5 & 4.97 & 8.30 & 327.6 & 543.5 \\
+PW & CFL limit 0.25 & 5.11 & 8.40 & 336.8 & 549.8 \\
+PW & Single step (no CFL) & 7.61 & 13.16 & 496.8 & 847.6 \\
+\bottomrule
+\end{tabular}
+\end{table}

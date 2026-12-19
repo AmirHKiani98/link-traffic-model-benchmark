@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Parameters selected by minimum training link-density MAE. Speeds are in $\mathrm{km/h}$, $K_j$ in $\mathrm{veh/km}$, and $Q$ in $\mathrm{veh/h}$; jam density and capacity are three-lane totals. A dash indicates an unused parameter. PW is not calibrated.}
+\label{tab:calibrated_parameters}
+\begin{tabular}{llrrrrr}
+\toprule
+\makecell{Calibrated\\on} & Model & $u_f$ & $w$ & $K_j$ & $Q$ & \makecell{Training MAE\\($\mathrm{veh/km}$)} \\
+\midrule
+29 Oct & CTM & 35 & 40 & 750 & 6000 & 5.21 \\
+29 Oct & PQ & 35 & --- & --- & 4500 & 7.36 \\
+29 Oct & SQ & 35 & --- & 750 & 4500 & 7.36 \\
+29 Oct & LTM & 35 & 30 & 200 & 4500 & 7.30 \\
+\midrule
+30 Oct & CTM & 35 & 10 & 750 & 6000 & 6.66 \\
+30 Oct & PQ & 35 & --- & --- & 4500 & 9.28 \\
+30 Oct & SQ & 35 & --- & 750 & 4500 & 9.28 \\
+30 Oct & LTM & 35 & 40 & 750 & 4500 & 9.28 \\
+\bottomrule
+\end{tabular}
+\end{table}

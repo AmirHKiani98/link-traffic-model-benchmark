@@ -1,0 +1,6 @@
+model,rows,identity_holds,share_identity_holds,inflow_cut,inflow_raised,identity_fails_without_inflow_change
+CTM,1296,1292,0.9969135802469136,4,0,0
+PQ,1296,1257,0.9699074074074074,39,0,0
+SQ,1296,1257,0.9699074074074074,39,0,0
+LTM,1296,1229,0.9483024691358025,67,0,0
+PW,1296,1296,1.0,0,0,0

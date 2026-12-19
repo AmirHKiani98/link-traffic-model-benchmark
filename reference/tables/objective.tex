@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Held-out objective sensitivity, with equal recording weights. Density MAE is the primary selection objective.}
+\label{tab:objective_sensitivity}
+\begin{tabular}{llrr}
+\toprule
+Model & Training objective & Density MAE ($\mathrm{veh/km}$) & Flow MAE ($\mathrm{veh/h}$) \\
+\midrule
+CTM & Density MAE & 5.97 & 396.6 \\
+CTM & Flow MAE & 6.07 & 395.6 \\
+PQ & Density MAE & 8.32 & 542.1 \\
+PQ & Flow MAE & 9.36 & 557.9 \\
+SQ & Density MAE & 8.32 & 542.1 \\
+SQ & Flow MAE & 9.36 & 557.9 \\
+LTM & Density MAE & 8.48 & 542.1 \\
+LTM & Flow MAE & 9.36 & 557.9 \\
+\bottomrule
+\end{tabular}
+\end{table}
